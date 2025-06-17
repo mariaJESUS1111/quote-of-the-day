@@ -1,0 +1,8 @@
+#generate {
+  transition: background-color 0.3s ease;
+}
+
+#generate:hover {
+  background-color: #0aa7ca; /* Slightly darker blue */
+  color: #fff;
+}
